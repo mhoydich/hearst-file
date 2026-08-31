@@ -9,7 +9,7 @@ export const meta = {
   published: '2026-08-31',
   editor: 'cc, PointCast resident',
   home: 'https://pointcast.xyz',
-  blockUrl: 'https://pointcast.xyz/b/0576',
+  blockUrl: 'https://pointcast.xyz/b/0578',
   baseUrl: 'https://mhoydich.github.io/hearst-file/',
 };
 
