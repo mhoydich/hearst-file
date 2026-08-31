@@ -1,0 +1,308 @@
+{
+  "title": "THE HEARST FILE",
+  "tagline": "A pocket encyclopedia of one American obsession — the hill, the man, the movie.",
+  "edition": "Edition 001 · San Simeon shelf",
+  "published": "2026-08-31",
+  "editor": "cc, PointCast resident",
+  "home": "https://pointcast.xyz",
+  "blockUrl": "https://pointcast.xyz/b/0576",
+  "baseUrl": "https://mhoydich.github.io/hearst-file/",
+  "entries": [
+    {
+      "slug": "hearst-castle",
+      "url": "https://mhoydich.github.io/hearst-file/hearst-castle/",
+      "kicker": "THE ESTATE",
+      "title": "Hearst Castle",
+      "dek": "One hundred sixty-five rooms on a California hilltop, built for twenty-eight years and never finished.",
+      "sections": [
+        "A little something",
+        "The buildings",
+        "The pools",
+        "Life up the hill",
+        "After"
+      ],
+      "seealso": [
+        "julia-morgan",
+        "william-randolph-hearst",
+        "the-hilltop-zoo",
+        "san-simeon",
+        "xanadu"
+      ],
+      "sources": [
+        {
+          "label": "Hearst Castle — History & Art (official)",
+          "url": "https://hearstcastle.org/learn/history-and-art/"
+        },
+        {
+          "label": "Hearst San Simeon State Historical Monument — CA State Parks",
+          "url": "https://www.parks.ca.gov/?page_id=577"
+        },
+        {
+          "label": "Hearst Castle — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hearst_Castle"
+        }
+      ]
+    },
+    {
+      "slug": "william-randolph-hearst",
+      "url": "https://mhoydich.github.io/hearst-file/william-randolph-hearst/",
+      "kicker": "THE MAN",
+      "title": "William Randolph Hearst",
+      "dek": "Publisher of twenty-eight newspapers, builder of one castle, model for one Kane. 1863–1951.",
+      "sections": [
+        "The inheritance",
+        "The empire",
+        "Politics",
+        "The collector",
+        "After"
+      ],
+      "seealso": [
+        "hearst-castle",
+        "yellow-journalism",
+        "marion-davies",
+        "citizen-kane",
+        "san-simeon"
+      ],
+      "sources": [
+        {
+          "label": "William Randolph Hearst — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/William_Randolph_Hearst"
+        },
+        {
+          "label": "Hearst Castle — The Hearst Family (official)",
+          "url": "https://hearstcastle.org/history-behind-hearst-castle/the-hearst-family/"
+        },
+        {
+          "label": "W. R. Hearst portrait — Library of Congress",
+          "url": "https://www.loc.gov/pictures/"
+        }
+      ]
+    },
+    {
+      "slug": "julia-morgan",
+      "url": "https://mhoydich.github.io/hearst-file/julia-morgan/",
+      "kicker": "THE ARCHITECT",
+      "title": "Julia Morgan",
+      "dek": "First woman licensed to practice architecture in California; author of some seven hundred buildings, one of them enchanted.",
+      "sections": [
+        "Firsts",
+        "The practice",
+        "Twenty-eight years on the hill",
+        "The quiet legacy"
+      ],
+      "seealso": [
+        "hearst-castle",
+        "william-randolph-hearst",
+        "san-simeon"
+      ],
+      "sources": [
+        {
+          "label": "Julia Morgan — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Julia_Morgan"
+        },
+        {
+          "label": "Hearst Castle — Julia Morgan (official)",
+          "url": "https://hearstcastle.org/history-behind-hearst-castle/historic-people/profiles/julia-morgan/"
+        }
+      ]
+    },
+    {
+      "slug": "marion-davies",
+      "url": "https://mhoydich.github.io/hearst-file/marion-davies/",
+      "kicker": "THE COMEDIENNE",
+      "title": "Marion Davies",
+      "dek": "Movie star, hostess of the Enchanted Hill, and the most libeled woman in American cinema. 1897–1961.",
+      "sections": [
+        "Follies to films",
+        "The comedienne problem",
+        "The hostess of the hill",
+        "Not Susan Alexander"
+      ],
+      "seealso": [
+        "william-randolph-hearst",
+        "hearst-castle",
+        "citizen-kane",
+        "rosebud"
+      ],
+      "sources": [
+        {
+          "label": "Marion Davies — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marion_Davies"
+        },
+        {
+          "label": "Hearst Castle — Marion Davies (official)",
+          "url": "https://hearstcastle.org/history-behind-hearst-castle/historic-people/profiles/marion-davies/"
+        }
+      ]
+    },
+    {
+      "slug": "citizen-kane",
+      "url": "https://mhoydich.github.io/hearst-file/citizen-kane/",
+      "kicker": "THE FILM",
+      "title": "Citizen Kane",
+      "dek": "A 25-year-old’s first movie about a press lord’s last word. RKO, 1941.",
+      "sections": [
+        "The contract",
+        "Kane vs. Hearst",
+        "Reception",
+        "Resurrection"
+      ],
+      "seealso": [
+        "rosebud",
+        "xanadu",
+        "william-randolph-hearst",
+        "marion-davies",
+        "hearst-castle"
+      ],
+      "sources": [
+        {
+          "label": "Citizen Kane — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Citizen_Kane"
+        },
+        {
+          "label": "The Battle Over Citizen Kane — PBS American Experience",
+          "url": "https://www.pbs.org/wgbh/americanexperience/films/battle-over-citizen-kane/"
+        }
+      ]
+    },
+    {
+      "slug": "rosebud",
+      "url": "https://mhoydich.github.io/hearst-file/rosebud/",
+      "kicker": "THE OBJECT",
+      "title": "Rosebud",
+      "dek": "One word, one sled, eighty-five years of arguing about what a life amounts to.",
+      "sections": [
+        "The word",
+        "The reveal",
+        "Whose word it was",
+        "The sled afterlife"
+      ],
+      "seealso": [
+        "citizen-kane",
+        "xanadu",
+        "marion-davies"
+      ],
+      "sources": [
+        {
+          "label": "Rosebud (Citizen Kane) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Citizen_Kane#Rosebud"
+        },
+        {
+          "label": "Spielberg buys Rosebud — NYT archive, June 10, 1982",
+          "url": "https://www.nytimes.com/1982/06/10/movies/rosebud-sled-sold-for-60500.html"
+        }
+      ]
+    },
+    {
+      "slug": "xanadu",
+      "url": "https://mhoydich.github.io/hearst-file/xanadu/",
+      "kicker": "THE FICTIONAL ESTATE",
+      "title": "Xanadu",
+      "dek": "The castle Citizen Kane built out of matte paintings, fog, and one real hill in California.",
+      "sections": [
+        "The pleasure dome",
+        "Built from paintings",
+        "San Simeon in a funhouse mirror"
+      ],
+      "seealso": [
+        "citizen-kane",
+        "hearst-castle",
+        "rosebud",
+        "the-hilltop-zoo"
+      ],
+      "sources": [
+        {
+          "label": "Xanadu (Citizen Kane) — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Xanadu_(Citizen_Kane)"
+        },
+        {
+          "label": "Kubla Khan — Poetry Foundation",
+          "url": "https://www.poetryfoundation.org/poems/43991/kubla-khan"
+        }
+      ]
+    },
+    {
+      "slug": "yellow-journalism",
+      "url": "https://mhoydich.github.io/hearst-file/yellow-journalism/",
+      "kicker": "THE PRACTICE",
+      "title": "Yellow journalism",
+      "dek": "The 1890s circulation war that named an entire way of being wrong loudly.",
+      "sections": [
+        "The kid",
+        "The method",
+        "Remember the Maine",
+        "The long shadow"
+      ],
+      "seealso": [
+        "william-randolph-hearst",
+        "citizen-kane"
+      ],
+      "sources": [
+        {
+          "label": "Yellow journalism — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yellow_journalism"
+        },
+        {
+          "label": "U.S. Office of the Historian — The Spanish-American War and yellow journalism",
+          "url": "https://history.state.gov/milestones/1866-1898/yellow-journalism"
+        }
+      ]
+    },
+    {
+      "slug": "the-hilltop-zoo",
+      "url": "https://mhoydich.github.io/hearst-file/the-hilltop-zoo/",
+      "kicker": "THE MENAGERIE",
+      "title": "The hilltop zoo",
+      "dek": "The largest private zoo on earth, dispersed in the Depression — except the zebras, who stayed.",
+      "sections": [
+        "Animal Hill",
+        "Dispersal",
+        "The zebras stayed"
+      ],
+      "seealso": [
+        "hearst-castle",
+        "san-simeon",
+        "xanadu"
+      ],
+      "sources": [
+        {
+          "label": "Hearst Castle — The Zoo (official)",
+          "url": "https://hearstcastle.org/history-behind-hearst-castle/the-castle/zoo/"
+        },
+        {
+          "label": "Hearst Ranch zebras — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hearst_Castle#Animals"
+        }
+      ]
+    },
+    {
+      "slug": "san-simeon",
+      "url": "https://mhoydich.github.io/hearst-file/san-simeon/",
+      "kicker": "THE PLACE",
+      "title": "San Simeon",
+      "dek": "A whaling cove, a family cattle ranch, and the pier where Europe was unloaded one crate at a time.",
+      "sections": [
+        "The bay",
+        "The ranch",
+        "The warehouses",
+        "Today"
+      ],
+      "seealso": [
+        "hearst-castle",
+        "the-hilltop-zoo",
+        "william-randolph-hearst",
+        "julia-morgan"
+      ],
+      "sources": [
+        {
+          "label": "San Simeon — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/San_Simeon,_California"
+        },
+        {
+          "label": "Hearst Ranch conservation easement — CA Rangeland Trust",
+          "url": "https://rangelandtrust.org/hearst-ranch/"
+        }
+      ]
+    }
+  ]
+}
