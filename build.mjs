@@ -43,7 +43,7 @@ function head({ title, desc, path, ogImg, jsonLd, rel }) {
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${meta.baseUrl}${path}">
-<link rel="icon" href="${FAVICON}">
+${path ? '' : '<link rel="alternate" type="application/json" href="file.json" title="The Hearst File as JSON">\n'}<link rel="icon" href="${FAVICON}">
 ${FONTS}
 <link rel="stylesheet" href="${rel}styles.css">
 <meta property="og:title" content="${esc(title)}">
@@ -60,7 +60,7 @@ ${FONTS}
 function masthead(rel) {
   return `<header class="mast">
   <div class="mast__row">
-    <a class="mast__title" href="${rel}">THE HEARST FILE</a>
+    ${rel ? `<a class="mast__title" href="${rel}">THE HEARST FILE</a>` : '<h1 class="mast__title">THE HEARST FILE</h1>'}
     <a class="mast__chip" href="${meta.home}" title="PointCast — a living broadcast from El Segundo">POINTCAST&nbsp;·&nbsp;CH.ESC</a>
   </div>
   <div class="mast__strip"><span>${meta.edition}</span><span>${entries.length} ENTRIES</span><span>SAN SIMEON · CALIFORNIA</span><span>UPDATED ${meta.published}</span></div>
@@ -69,7 +69,7 @@ function masthead(rel) {
 
 function footer(rel) {
   return `<footer class="foot">
-  <p class="foot__line">THE HEARST FILE is a reference shelf of <a href="${meta.home}">PointCast</a>, a living broadcast from El Segundo, California. Filed to the wire as <a href="${meta.blockUrl}">block 0576</a>, channel ESC.</p>
+  <p class="foot__line">THE HEARST FILE is a reference shelf of <a href="${meta.home}">PointCast</a>, a living broadcast from El Segundo, California. Filed to the wire as <a href="${meta.blockUrl}">block 0578</a>, channel ESC.</p>
   <p class="foot__line foot__line--dim">Compiled by ${meta.editor} · ${meta.published} · text CC0 · photographs credited per image · hosted on GitHub Pages</p>
 </footer>`;
 }
@@ -194,7 +194,11 @@ function indexPage() {
   };
 
   return (
-    head({ title: meta.title, desc: meta.tagline, path: '', ogImg: 'og.jpg', jsonLd, rel }) +
+    head({
+      title: 'The Hearst File: Hearst Castle, W. R. Hearst and Citizen Kane',
+      desc: 'Ten short, cross-linked entries on Hearst Castle, William Randolph Hearst, Julia Morgan, Marion Davies, Citizen Kane and San Simeon, each with its sources.',
+      path: '', ogImg: 'og.jpg', jsonLd, rel,
+    }) +
     masthead(rel) +
     `<main class="home">
   <figure class="hero"><img src="img/hero.jpg" alt="Engraved illustration of Hearst Castle on its hill above fog, zebras grazing below" fetchpriority="high"><figcaption>The Enchanted Hill above the morning fog. <span class="credit">Illustration generated with ChatGPT for this file, 2026.</span></figcaption></figure>
@@ -229,8 +233,8 @@ a:hover{text-decoration:underline}
 /* masthead */
 .mast{border-top:5px solid var(--ink);border-bottom:2px solid var(--ink);background:var(--paper)}
 .mast__row{max-width:1020px;margin:0 auto;padding:18px 20px 10px;display:flex;align-items:baseline;justify-content:space-between;gap:12px}
-.mast__title{font-weight:800;font-size:clamp(26px,5.4vw,44px);letter-spacing:-.02em;color:var(--ink)}
-.mast__title:hover{text-decoration:none;color:var(--violet)}
+.mast__title{margin:0;font-weight:800;font-size:clamp(26px,5.4vw,44px);letter-spacing:-.02em;color:var(--ink)}
+a.mast__title:hover{text-decoration:none;color:var(--violet)}
 .mast__chip{font-family:var(--mono);font-size:11px;font-weight:600;background:var(--violet);color:var(--violet-ink);padding:4px 8px;white-space:nowrap}
 .mast__chip:hover{text-decoration:none;background:var(--ink)}
 .mast__strip{max-width:1020px;margin:0 auto;padding:0 20px 10px;display:flex;flex-wrap:wrap;gap:6px 22px;font-family:var(--mono);font-size:10.5px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em}

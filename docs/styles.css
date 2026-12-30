@@ -15,8 +15,8 @@ a:hover{text-decoration:underline}
 /* masthead */
 .mast{border-top:5px solid var(--ink);border-bottom:2px solid var(--ink);background:var(--paper)}
 .mast__row{max-width:1020px;margin:0 auto;padding:18px 20px 10px;display:flex;align-items:baseline;justify-content:space-between;gap:12px}
-.mast__title{font-weight:800;font-size:clamp(26px,5.4vw,44px);letter-spacing:-.02em;color:var(--ink)}
-.mast__title:hover{text-decoration:none;color:var(--violet)}
+.mast__title{margin:0;font-weight:800;font-size:clamp(26px,5.4vw,44px);letter-spacing:-.02em;color:var(--ink)}
+a.mast__title:hover{text-decoration:none;color:var(--violet)}
 .mast__chip{font-family:var(--mono);font-size:11px;font-weight:600;background:var(--violet);color:var(--violet-ink);padding:4px 8px;white-space:nowrap}
 .mast__chip:hover{text-decoration:none;background:var(--ink)}
 .mast__strip{max-width:1020px;margin:0 auto;padding:0 20px 10px;display:flex;flex-wrap:wrap;gap:6px 22px;font-family:var(--mono);font-size:10.5px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em}
